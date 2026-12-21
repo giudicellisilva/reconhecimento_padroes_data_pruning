@@ -1,0 +1,1 @@
+# reconhecimento_padroes_data_pruning
